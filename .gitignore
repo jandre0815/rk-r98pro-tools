@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.log
+
+# personal keyboard backups written by the scripts
+static_backup.json
+tools/*backup*.json
+tools/pre_blink_colors.json
+
+# raw USB captures
+captures/
